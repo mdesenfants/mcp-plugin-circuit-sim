@@ -28,7 +28,7 @@ LLMs routinely guess breadboard safety—missing flyback diodes, ignoring floati
 
 | Endpoint | Purpose |
 | :--- | :--- |
-| `GET /circuit/sim` | Interactive HTML5 breadboard UI with 4 presets and `#spec=` share links |
+| `GET /circuit/sim` | Interactive HTML5 breadboard UI with built-in presets and `#spec=` share links |
 | `POST /circuit/simulate` | JSON netlist MNA solver API |
 | `POST /mcp` | Standalone MCP JSON-RPC 2.0 endpoint exposing `circuit_simulate` |
 | `GET /.well-known/mcp-plugin.json` | Auto-discovery manifest with `version`, `deployed_at`, and `schema_hash` |
